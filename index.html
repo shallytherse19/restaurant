@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RMV Catering </title>
+  <meta name="description" content="RMV - elegant catering & restaurant template" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+  
+  :root{
+    --bg:#f7f3f3; --panel:#f7f3f3; --deep:#9aaeb8; --gold:#c6a567; --muted:#bfbfbf;
+    --glass: rgba(111, 62, 62, 0.04);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:#fff;font-family:'Poppins',sans-serif}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:1200px;margin:0 auto;padding:18px}
+
+  /*  TOP CONTACT BAR  */
+  .top-bar{background:#01375d;color:white;padding:8px 0;font-size:15px}
+  .top-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:8px}
+  .top-left{display:flex;gap:18px;align-items:center;color:var(--muted)}
+  .top-icons a{margin-left:2px;color:var(--muted);text-decoration:none}
+  .social-icons {
+  display: flex;
+  
+  justify-content: center;
+  margin-top: -15px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  font-size: 24px;
+  color: #fff; 
+  
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  
+  color: #fcc709;
+  transform: scale(1.2);
+}
+
+
+/* ===== Header ===== */
+.site-header {
+  background-color:white;
+  padding: 10px 0;
+  color:#01375d;
+  font-family: "Playfair Display", serif;
+}
+
+/* Container for logo + nav + button */
+.nav-inner {
+  display: flex;
+  justify-content: space-between; /* space between logo, nav, and button */
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Logo ===== */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: white;
+  background-color: #01375d;
+  padding: 19px;
+  border-radius: 23px;
+}
+
+/* .mark {
+  width: 10px;
+  height: 10px;
+  background-color: gold;
+  border-radius: 50%;
+  margin-right: 10px;
+} */
+
+/* ===== Navigation in a Row ===== */
+.main-nav ul {
+  list-style: none;          /* removes dots */
+  display: flex;             /* makes items go horizontally */
+  gap: 30px;                 /* spacing between items */
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav ul li a {
+  color: black;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.main-nav ul li a:hover {
+  color: #fcc709;
+} 
+
+/* ===== Book Button ===== */
+.book-btn {
+  background-color: gold;
+  color: #003a5d;
+  padding: 8px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background-color:black;
+  color: #fcc709;
+}
+
+/* ===== Responsive (for mobile) ===== */
+@media (max-width: 768px) {
+  .nav-inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-nav ul {
+    flex-direction: column; /* stack vertically on small screens */
+    gap: 15px;
+    text-align: center;
+  }
+
+  .book-btn {
+    margin-top: 10px;
+  }
+}
+
+
+  /* HERO */
+  .hero{height:78vh;background-image :url(nav.jpg) ;:nav -background-size:cover ; background-position:center ;display:flex ;align-items:center;justify-content:center;position:relative;}
+  .hero .overlay{background:rgba(24, 17, 17, 0.55);padding:48px;border-radius:8px;text-align:center;max-width:900px}
+  .hero small{color:var(--gold);display:block;font-family:'Playfair Display',serif;margin-bottom:6px}
+  .hero h1{font-family:'Playfair Display',serif;font-size:46px;letter-spacing:1px;margin-bottom:10px;color: #fcc709;}
+  .hero p.lead{color:#ddd;margin-bottom:18px}
+
+  /* ABOUT  */
+  .about{background-color:rgb(135, 47, 47)  center/cover;padding:100px 18px}
+  .about .about-box{max-width:860px;margin:0 auto;background:rgba(255,255,255,0.03);padding:60px;border-left:6px solid #111;border-right:6px solid #111;text-align:center}
+  .about .mini-title{color:black;font-family:'Playfair Display',serif;margin-bottom:8px;font-size: 17px;}
+  .about .main-title{font-size:34px;color:black;margin-bottom:14px}
+  .about p{color:#01375d;line-height:1.8;font-size: 20px;}
+
+ /* ===== Service Section ===== */
+.services-section {
+  background-color: #fffaf5;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.services-section h2 {
+  color: #003a5d;
+  font-size: 2.5rem;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 60px;
+  font-weight: bold;
+}
+
+/* Container for all service cards */
+.service-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 0 40px;
+}
+
+/* Each Card */
+.service-card {
+  background-color: #003a5d;
+  color: white;
+  width: 360px; /* increased width */
+  min-height: 450px; /* taller card */
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Image inside card */
+.service-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.service-card h3 {
+  font-size: 1.6rem;
+  color: white;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Description */
+.service-card p {
+  color: #ffcc33;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0 auto;
+  width: 90%;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .service-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    width: 80%;
+    min-height: 400px;
+  }
+}
+
+
+  /*MENU GRID  */
+  .menu-section{padding:72px 18px;background:var(--panel);background-color: #01375d;}
+  .menu-head{text-align:center;margin-bottom:28px}
+  .menu-head h2{font-size:40px;color: white;}
+  .menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;align-items:start}
+  .menu-item{display:flex;gap:12px;align-items:flex-start;background:transparent;padding:12px}
+  .menu-item img{width:88px;height:88px;object-fit:cover;border-radius:6px}
+  .menu-item .meta{flex:1}
+  .menu-item h4{font-size:20px;margin-bottom:6px;color:white ;}
+  .menu-item p{color:var(--muted);font-size:14px;margin-bottom:6px}
+  .menu-item .price{color:var(--gold);font-weight:700;font-size:18px}
+ .menu-btn{border-radius: 25px;margin-left: 100px;margin-top: 20px;}
+  @media(max-width:1100px){ .menu-grid{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:600px){ .menu-grid{grid-template-columns:repeat(1,1fr)} }
+
+
+  /* Catering Section Styles */
+.catering-section {
+  background-color:white;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.catering-section h2 {
+  color:black;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.catering-section p {
+  color: #01375d;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+/* Container for 3 boxes */
+.catering-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Each catering box */
+.catering-box {
+  background-color: #01375d;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.catering-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.catering-box h3 {
+  color: white;
+  font-size: 1.3rem;
+  margin: 15px 0 5px;
+}
+
+.catering-box p {
+  color: #fcc709;
+  padding: 0 15px 20px;
+  font-size: 0.95rem;
+}
+
+.catering-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Button */
+.catering-btn {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: #01375d;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: backgroun 0.3s ease;
+}
+
+.catering-btn:hover {
+  background-color: #fcc709;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .catering-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+  /* BOOKING FORM  */
+  .book-section{padding:72px 18px;background:#0f1112;text-align:center}
+  .book-section h2{font-size:40px;margin-bottom:18px}
+  .reservation-form{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1100px;margin:28px auto 0}
+  .reservation-form input, .reservation-form select{padding:18px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:#fff}
+  .book-btn{grid-column:2/span 2;justify-self:center;padding:16px 38px;background:#01375d;border:1px solid rgba(255,255,255,0.09);color:#fff;cursor:pointer}
+
+  @media(max-width:1100px){ .reservation-form{grid-template-columns:repeat(2,1fr)} .book-btn{grid-column:1/span 2} }
+  @media(max-width:650px){ .reservation-form{grid-template-columns:repeat(1,1fr)} .book-btn{grid-column:1/span 1} }
+
+  /* GALLERY + STATS */
+  .gallery-section{padding:0;background:var(--panel)}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .gallery-grid img{width:90%;height:320px;object-fit:cover}
+  @media(max-width:1000px){ .gallery-grid{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:600px){ .gallery-grid{grid-template-columns:repeat(1,1fr)} }
+
+  .counter-section{display:flex;justify-content:space-between;align-items:center;padding:48px 18px;border-top:1px solid rgba(255,255,255,0.03);border-bottom:1px solid rgba(255,255,255,0.03)}
+  .counter-box{text-align:center;flex:1;padding:12px}
+  .counter-box img{width:72px;margin-bottom:8px;filter:grayscale(0) hue-rotate(-15deg) saturate(1.6)}
+  .counter-box h2{font-size:44px;margin-bottom:6px}
+  .counter-box p{color:var(--muted);letter-spacing:1px}
+
+  /*  TEAM CAROUSEL  */
+  .team-section{padding:64px 18px;background:var(--panel)}
+  .team-section .container{max-width:1200px;background-color: #01375d;}
+  .team-small{text-align:center;color:white;font-family:'Playfair Display',serif;margin-bottom:6px}
+  .team-title{text-align:center;font-size:40px;margin-bottom:28px;color: black;}
+  .team-carousel{position:relative;overflow:hidden}
+  .team-track{display:flex;gap:28px;padding:8px;transition:transform .6s cubic-bezier(.22,.9,.33,1);will-change:transform}
+  .team-slide{flex:0 0 320px;min-width:320px;background-color:#01375d;}
+  .team-slide img{width:100%;height:380px;object-fit:cover;border-radius:4px;box-shadow:0 8px 28px rgba(0,0,0,0.6);background-color: #01375d;}
+  .team-meta{text-align:center;margin-top:14px}
+  .team-meta h3{font-size:22px;margin-bottom:6px;color: white;}
+  .team-meta p{color:var(--gold);margin:0}
+  .team-dots{display:flex;gap:8px;justify-content:center;margin-top:18px}
+  .team-dots button{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.12);border:0;cursor:pointer}
+  .team-dots button.active{background:var(--gold)}
+
+  @media(min-width:1300px){ .team-slide{flex:0 0 23.5%;min-width:23.5%} .team-slide img{height:360px} }
+  @media(min-width:980px) and (max-width:1299px){ .team-slide{flex:0 0 30%;min-width:30%} }
+  @media(max-width:979px){ .team-slide{flex:0 0 70%;min-width:70%} .team-slide img{height:340px} }
+  @media(max-width:560px){ .team-title{font-size:30px} }
+
+  /* TESTIMONIAL  */
+  .testimonial-section{padding:72px 18px;background:var(--panel)}
+  .testimonial-container{max-width:1200px;margin:0 auto;display:flex;gap:24px;align-items:stretch}
+  .testimonial-content{flex:1;background:#b98e48eb;padding:44px;border-radius:4px}
+  .testimonial-header{display:flex;align-items:center;gap:16px;justify-content:space-between;}
+  .testimonial-avatar{width:84px;height:84px;border-radius:50%;border:3px solid var(--gold);object-fit:cover}
+  .testimonial-header h3{font-size:20px;margin:0;}
+  .testimonial-role{color:#616060;}
+  .testimonial-quote{font-size:54px;color:var(--gold);font-family:'Playfair Display',serif}
+  .testimonial-text{margin-top:18px;line-height:1.8;color:#0c0c0c}
+  .testimonial-stars{color:var(--gold);margin-top:20px;font-size:20px;color: #f7ed26;}
+
+  .testimonial-image{flex:1;overflow:hidden}
+  .testimonial-image img{width:100%;height:100%;object-fit:cover}
+
+  @media(max-width:992px){ .testimonial-container{flex-direction:column} }
+
+  /*  BLOG / NEWS  */
+  .blog-section{padding:72px 18px;background:var(--panel)}
+  .blog-small{text-align:center;color:var(--gold);font-family:'Playfair Display',serif;margin-bottom:6px}
+  .blog-title{text-align:center;font-size:40px;margin-bottom:28px}
+  .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1200px;margin:0 auto}
+  .post-card{background:#0f1112;overflow:hidden;min-height:420px}
+  .post-media{position:relative}
+  .post-media img{width:100%;height:210px;object-fit:cover;display:block;transition:transform .45s}
+  .post-date{position:absolute;left:16px;top:16px;background:var(--gold);color:var(--deep);padding:8px 12px;border-radius:4px;font-size:13px}
+  .post-body{padding:20px}
+  .post-meta{color:var(--gold);margin-bottom:8px}
+  .post-title{font-size:22px;margin-bottom:12px}
+  .post-excerpt{color:var(--muted);line-height:1.7}
+  .post-read{color:var(--gold);display:inline-block;margin-top:12px}
+
+  @media(max-width:1100px){ .blog-grid{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:640px){ .blog-grid{grid-template-columns:repeat(1,1fr)} .blog-title{font-size:30px} }
+
+  /* NEWSLETTER */
+  .newsletter-section{padding:32px 18px;background:#0c0d0e;border-top:1px solid rgba(255,255,255,0.03)}
+  .newsletter-container{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .news-icon{font-size:44px;color:var(--gold)}
+  .newsletter-form{display:flex;gap:0;width:100%;max-width:760px}
+  .newsletter-form input{flex:1;padding:16px;border-radius:2px;border:1px solid rgba(255,255,255,0.08);background:#0e1113;color:#fff}
+  .newsletter-form button{background:var(--gold);color:var(--deep);padding:14px 26px;border:0;cursor:pointer}
+
+  @media(max-width:800px){ .newsletter-container{flex-direction:column;align-items:flex-start} .newsletter-form{width:100%} .newsletter-form input,.newsletter-form button{width:100%} }
+
+  /*  FOOTER  */
+  .site-footer{background:#182643;color:white;}
+  .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:22px;padding:44px 18px}
+  .footer-logo{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .logo-icon{width:56px;height:56px;border-radius:8px;color: black;display:flex;align-items:center;justify-content:center;color:#08100f;font-weight:700}
+  .footer-desc{color:var(--muted);line-height:1.8}
+  .footer-social .soc{display:inline-block;width:44px;height:44px;background:rgba(255,255,255,0.03);color:var(--muted);margin-right:10px;border-radius:6px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+  .footer-col h4{color:#fcc709;margin-bottom:10px;font-family:'Playfair Display',serif}
+  .footer-links ul{list-style:none;padding:0;margin:0}
+  .footer-links a{color:var(--muted);display:block;padding:6px 0}
+  .footer-contact .contact-row{display:flex;gap:12px;align-items:center;color:var(--muted);margin-bottom:10px}
+  .footer-hours .hours td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.03)}
+  .footer-ribbon{text-align:center;background:white;color:#01375d;padding:8px;font-weight:700}
+
+  @media(max-width:980px){ .footer-inner{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:560px){ .footer-inner{grid-template-columns:1fr} }
+
+  /*  Floating WhatsApp & scrollTop  */
+  .wa-float{position:fixed;right:18px;bottom:18px;background:#25D366;color:#182643;padding:14px;border-radius:50%;font-size:20px;display:flex;align-items:center;justify-content:center;z-index:999}
+  .scroll-top{position:fixed;right:18px;bottom:86px;background:white;color:#182643;width:56px;height:56px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:20px;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,0.25)}
+
+  
+  h2,h3,h4{font-family:'Playfair Display',serif}
+  </style>
+</head>
+<body>
+
+  <!-- TOP BOT -->
+  <div class="top-bar">
+    <div class="top-inner">
+      <div class="top-left">
+        <div>📞 +91 98765 43210</div>
+        <div>✉ rmvcatering@gmail.com</div>
+      </div>
+      <div class="social-icons">
+  <a href="https://wa.me/919876543210" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="https://www.instagram.com/rmvtechnologies" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+  <a href="https://twitter.com/yourrestaurant" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+  <a href="https://facebook.com/yourrestaurant" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+</div>
+
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="site-header" role="banner">
+    <div class="nav-inner container">
+      <div class="logo"><div class="mark"></div> RMV Catering</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <!-- <li><a href="#team of restaurant">Our Professionals</a></li>
+          <li><a href="#testimonial">Testimonial</a></li> -->
+          <!-- <li><a href="#blog">Our Blog</a></li> -->
+          <li><a href="#contact">contact Us</a></li>
+        </ul>
+      </nav>
+      <a class="book-btn" href="#book">Book Us </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero" aria-label="Hero">
+    <div class="overlay">
+      <small></small>
+      <h1>Delicious Food The Best — Only Taste Wonder</h1>
+      <p class="lead">Enjoy exceptional flavours — weddings, functions & private catering across India</p>
+      <div style="display:flex;gap:12px;justify-content:center">
+        <a class="book-btn" href="#menu" style="background:#182643;color:white">View Menu</a>
+        <a class="book-btn" href="#book" style="background:transparent;border:1px solid rgba(255,255,255,0.08)"></a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- ABOUT  -->
+    <section id="about" class="about" aria-labelledby="aboutTitle">
+      <div class="about-box">
+        <div class="mini-title">Our story</div>
+        <div class="main-title">LOVE FOR FOOD</div>
+        <p>Welcome. This is RMV catering. Elegant & sophisticated — we provide temple, wedding and corporate catering with traditional flavours and a modern touch. Smooth animations, fast service and an engaging experience are our promise.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES  -->
+    <section id="service" class="services-section">
+  <h2>Try Our Special Offer</h2>
+  <div class="service-cards">
+    <div class="service-card">
+      <img src="service 1.jpeg" alt="Breakfast Specials">
+      <h3>Breakfast Specials</h3>
+      <p>Start your day with dosa, idli, and filter coffee.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="ser1.jpg" alt="Traditional Meals">
+      <h3>Traditional Meals</h3>
+      <p>Full South Indian thali served on banana leaves.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="ser2.webp" alt="Healthy Dinner Options">
+      <h3>Healthy Dinner Options</h3>
+      <p>Light, wholesome South Indian meals prepared with fresh ingredients and less oil.</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- MENU  -->
+    <section id="menu" class="menu-section" aria-labelledby="menuTitle">
+      <div class="container menu-head">
+        <h2 id="menuTitle">Try Our Dishes</h2>
+      </div>
+
+      <div class="container">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="menu1.jpg" alt="Cafe Alatee">
+            <div class="meta">
+              <h4>Idli Vada</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹25</div> -->
+          </div>
+
+          <div class="menu-item">
+            <img src="menu2.avif" alt="Black Magic Cake">
+            <div class="meta">
+              <h4>Dosa</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 240</div> -->
+          </div>
+
+          <div class="menu-item">
+            <img src="menu3.jpg" alt="Sea Bass">
+            <div class="meta">
+              <h4>Idiyapam</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 525</div> -->
+          </div>
+
+          <div class="menu-item">
+            <img src="menu4.jpg" alt="Peanut Bars">
+            <div class="meta">
+              <h4>Poori</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 225</div> -->
+          </div>
+
+           <div class="menu-item">
+            <img src="menu5.jpg" alt="Peanut Bars">
+            <div class="meta">
+              <h4>Thali</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 225</div> -->
+          </div>
+
+           <div class="menu-item">
+            <img src="menu6.webp" alt="Peanut Bars">
+            <div class="meta">
+              <h4>Chapthi</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 225</div> -->
+          </div>
+
+           <div class="menu-item">
+            <img src="menu7.webp" alt="Peanut Bars">
+            <div class="meta">
+              <h4>Noodles</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 225</div> -->
+          </div>
+
+           <div class="menu-item">
+            <img src="menu8.jpg" alt="Peanut Bars">
+            <div class="meta">
+              <h4>Parota</h4>
+              <p></p>
+            </div>
+            <!-- <div class="price">₹ 225</div> -->
+          </div>
+         <a href="menu.html" class="menu-btn" style="background:white;color:#01375d; display:flex;gap:1px;justify-content:center">View Full Menu</a> 
+<!-- <div style="display:flex;gap:12px;justify-content:center">
+        <a class="book-btn" href="#menu.html" style="background:#182643;color:white">View Menu</a>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering Section -->
+<section class="catering-section">
+  <h2>🍛 Our Catering Services</h2>
+  <p>Make your celebrations unforgettable with authentic South Indian flavors. From weddings to corporate events, we serve every dish with love and tradition.</p>
+
+  <div class="catering-container">
+    <!-- Box 1 -->
+    <div class="catering-box">
+      <img src="cater1.jpg" alt="Wedding Catering">
+      <h3>Wedding Catering</h3>
+      <p>Celebrate your special day with traditional South Indian feasts, served with warmth and authenticity.</p>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="catering-box">
+      <img src="cater2.jpeg" alt="Corporate Catering">
+      <h3>Corporate Events</h3>
+      <p>Professional buffet setups and elegant menus, perfect for conferences and office gatherings.</p>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="catering-box">
+      <img src="cater3.webp" alt="Private Parties">
+      <h3>Brithday Parties</h3>
+      <p>From birthdays to family get-togethers — enjoy custom menus and live dosa counters at your event!</p>
+    </div>
+  </div>
+
+  <a href="https://wa.me/919876543210" class="catering-btn" target="_blank">📞 Book Catering Now</a>
+</section>
+
+
+    <!-- BOOKING  -->
+    <!-- <section id="book" class="book-section">
+      <div class="container">
+        <h2>Book A Table On Time</h2>
+        <p style="color:var(--muted);max-width:900px;margin:0 auto">Quickly reserve a table or request a catering quote. </p>
+
+        <form id="bookForm" class="reservation-form" aria-label="Booking form">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="tel" name="phone" placeholder="Your Phone" required />
+          <input type="text" name="persons" placeholder="Persons" required />
+          <input type="date" name="date" placeholder="Date" />
+          <input type="time" name="time" placeholder="Time" />
+          <button type="submit" class="book-btn">Book Table</button>
+        </form>
+      </div>
+    </section> -->
+
+    <!-- GALLERY  -->
+    <section id="gallery" class="gallery-section">
+      <div class="gallery-grid">
+        
+        <img src="gallery1.jpeg" alt="gallery 1">
+        <img src="gallery2.webp" alt="gallery 2">
+        <img src="gallery3.jpg" alt="gallery 3">
+        <img src="gallery4.jpg" alt="gallery 4">
+      </div>
+    </section>
+
+    <!-- STATS  -->
+    <!-- <section class="counter-section" aria-label="stats">
+      <div class="counter-box">
+        <img src="icons/cutlery.png" alt="">
+        <h2>179+</h2><p>Members</p>
+      </div>
+      <div class="counter-box">
+        <img src="icons/bowl.png" alt="">
+        <h2>161+</h2><p>Donations</p>
+      </div>
+      <div class="counter-box">
+        <img src="icons/plate.png" alt="">
+        <h2>255+</h2><p>Specialist</p>
+      </div>
+      <div class="counter-box">
+        <img src="icons/noodles.png" alt="">
+        <h2>148+</h2><p>Dalicases</p>
+      </div>
+    </section> -->
+
+    <!-- TEAM CAROUSEL  -->
+    <section id="team" class="team-section">
+      <div class="container">
+        <div class="team-small">Team Of Restaurant</div>
+        <div class="team-title">Meet Our Professionals</div>
+
+        <div class="team-carousel" aria-roledescription="carousel">
+          <div class="team-track">
+            <div class="team-slide">
+              <img src="chef1.jpg" alt="chef 1">
+              <div class="team-meta"><h3>Alex John</h3><p></p></div>
+            </div>
+            <div class="team-slide">
+              <img src="chef2.jpeg" alt="chef 2">
+              <div class="team-meta"><h3>Daniel</h3><p></p></div>
+            </div>
+            <div class="team-slide">
+              <img src="chef3.jpg" alt="chef 3">
+              <div class="team-meta"><h3>Michal </h3><p></p></div>
+            </div>
+            <div class="team-slide">
+              <img src="chef4.webp" alt="chef 4">
+              <div class="team-meta"><h3>Priya Kumar</h3><p></p></div>
+            </div>
+            <div class="team-slide">
+              <img src="chef5.webp" alt="chef 5">
+              <div class="team-meta"><h3>Ravi Shankar</h3><p></p></div>
+            </div>
+            <div class="team-slide">
+              <img src="chef6.webp" alt="chef 6">
+              <div class="team-meta"><h3>Saranya</h3><p></p></div>
+            </div>
+            <div class="team-slide">
+              <img src="chef7.jpg" alt="chef 7">
+              <div class="team-meta"><h3>Mathesh</h3><p></p></div>
+            </div>
+          </div>
+
+          <div class="team-dots" role="tablist" aria-label="Team slides"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL  -->
+    <!-- <section class="testimonial-section">
+      <div class="testimonial-container">
+        <div class="testimonial-content">
+          <div class="testimonial-header">
+            <div style="display:flex;align-items:center;gap:16px">
+              <img src="testi1.jpg" alt="Michal Smart" class="testimonial-avatar">
+              <div>
+                <h3>Michal Smart</h3>
+                <div class="testimonial-role">Cook</div>
+              </div>
+            </div>
+            <div class="testimonial-quote">❞</div>
+          </div>
+
+          <p class="testimonial-text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. Lorem Ipsum is simply text of the printing and typesetting industry.</p>
+
+          <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+
+          <div class="testimonial-dots" style="margin-top:18px"><span class="active"></span><span></span><span></span></div>
+        </div>
+
+         <div class="testimonial-image">
+          <img src="testi2.webp" alt="Chef cooking shrimp">
+        </div> 
+      </div>
+    </section> -->
+
+    <!-- BLOG / NEWS  -->
+    <!-- <section id="blog" class="blog-section">
+      <div class="container">
+        <div class="blog-small">Our Blog</div>
+        <div class="blog-title">Be First Who Read News</div>
+
+        <div class="blog-grid">
+          <article class="post-card">
+            <div class="post-media">
+              <img src="blog1.jpg" alt="">
+              <time class="post-date">April 18, 2022</time>
+            </div>
+            <div class="post-body">
+              <div class="post-meta">👤 &nbsp; 🏷️ Food</div>
+              <h3 class="post-title">Cooking Dining Experience</h3>
+              <p class="post-excerpt">Contrary to popular belief, Lorem Ipsum is not simply random text.</p>
+              <hr class="post-sep">
+              <a class="post-read" href="#">Read More ──</a>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-media">
+              <img src="blog2.jpg" alt="">
+            </div>
+            <div class="post-body">
+              <div class="post-meta">👤 &nbsp; 🏷️ Food</div>
+              <h3 class="post-title">Spaghetti With Rock Shrimp</h3>
+              <p class="post-excerpt">Contrary to popular belief, Lorem Ipsum is not simply random text.</p>
+              <hr class="post-sep">
+              <a class="post-read" href="#">Read More ──</a>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-media">
+              <img src="blog3.jpg" alt="">
+              <time class="post-date">April 18, 2022</time>
+            </div>
+            <div class="post-body">
+              <div class="post-meta">👤 &nbsp; 🏷️ Food</div>
+              <h3 class="post-title">Life Is A Combination Of Food</h3>
+              <p class="post-excerpt">Contrary to popular belief, Lorem Ipsum is not simply random text.</p>
+              <hr class="post-sep">
+              <a class="post-read" href="#">Read More ──</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center;margin-top:36px">
+          <a class="view-menu" href="#">View All Posts ──</a>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- NEWSLETTER  -->
+    <!-- <section class="newsletter-section">
+      <div class="newsletter-container container">
+        <div style="display:flex;align-items:center;gap:18px">
+          <div class="news-icon">✉️</div>
+          <h2>Subscribe Our Newsletter</h2>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your Email Address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section> -->
+
+    <!-- GOOGLE MAP  -->
+    <section id="contact" style="padding:36px 18px;background:var(--panel)">
+      <div class="container" style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:280px">
+          <h3 style="color:#182643;margin-bottom:8px">Contact & Address</h3>
+          <p style="color:black">Phone: <a href="tel:+919876543210">+91 98765 43210</a><br>Email: <a href="mailto:catering@example.com">rmvcatering@gmail.com</a><br>Address: Karimedu, Madurai, Tamil Nadu</p>
+        </div>
+
+        <div style="flex:2;min-width:300px;height:260px;border-radius:8px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,0.5)">
+          <iframe width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3910.275626011316!2d78.1102733!3d9.933151299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c5bc26d62823%3A0x650aa73412bb013e!2sKarimedu%2C%20Madurai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1730441987563">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER  -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-col footer-about">
+        <div class="footer-logo"><div class="logo-icon"></div><div class="logo-text"><strong>Rmv Catering</strong></div></div>
+        <p class="footer-desc">Bring the taste of South India to your special occasions.
+We cater with love, tradition, and mouth-watering flavors.</p>
+        <div class="footer-social">
+          <a class="soc" href="#"></a><a class="soc" href="#"></a><a class="soc" href="#"></a><a class="soc" href="#"></a>
+        </div>
+      </div>
+
+      <div class="footer-col footer-links">
+        <h4>Use Full Link</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Menu</a></li>
+        
+        <!-- <ul style="margin-top:12px"> -->
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Our Professioanls</a></li>
+          <!-- <li><a href="#">Testimonial</a></li>
+          <li><a href="#">Our Blog</a></li> -->
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- <div class="footer-col footer-contact">
+        <h4>Contact Us</h4>
+        <div class="contact-row"><span class="ico">📞</span><a href="tel:+1800001658">+1 800-001-658</a></div>
+        <div class="contact-row"><span class="ico">✉️</span><a href="mailto:peacefulqode@gmail.com">peacefulqode@gmail.com</a></div>
+        <div class="contact-row"><span class="ico">📍</span><address style="color:var(--muted)">Themeforest, Envato HQ 24 Fifth st., Los Angeles, USA</address></div>
+      </div> -->
+
+      <div class="footer-col footer-hours">
+        <h4>Opening Hours</h4>
+        <table class="hours">
+          <tr><td>Mon - Tue</td><td>10.00 am - 10.00 pm</td></tr>
+          <tr><td>Wed - Thu</td><td>10.00 am - 9.00 pm</td></tr>
+          <tr><td>Sat</td><td>09.00 am - 10.00 pm</td></tr>
+          <tr><td>Sun</td><td>09.00 am - 11.00 pm</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="footer-ribbon">Made in Madurai — RMV Catering</div>
+  </footer>
+
+  <!-- Floating WhatsApp & Scroll top -->
+  <a class="wa-float" id="waFloat" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp chat">💬</a>
+  <div class="scroll-top" id="scrollTop" title="Back to top">↑</div>
+
+  
+  <script>
+  (function(){
+    
+        const form = document.getElementById('bookForm');
+    const WA = '919876543210';
+    if(form){
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        const name = (this.name.value||'').trim();
+        const phone = (this.phone.value||'').trim();
+        const persons = (this.persons.value||'').trim();
+        const date = (this.date.value||'-');
+        const time = (this.time.value||'-');
+
+        if(!name || !phone || !persons){
+          alert('Please fill Name, Phone and Persons.');
+          return;
+        }
+        const msg = encodeURIComponent(
+          `Hello Millennium Catering,%0A%0AName: ${name}%0APhone: ${phone}%0APersons: ${persons}%0ADate: ${date}%0ATime: ${time}%0A%0APlease share availability & quote.`
+        );
+        const url = 'https://wa.me/' + WA + '?text=' + msg;
+        window.open(url, '_blank');
+      });
+    }
+
+    
+    const news = document.getElementById('newsletterForm');
+    if(news){
+      news.addEventListener('submit', function(e){
+        e.preventDefault();
+        const em = this.querySelector('input[type="email"]').value.trim();
+        if(!em){ alert('Please enter email'); return; }
+        alert('Thanks! You subscribed with ' + em + ' (demo).');
+        this.reset();
+      });
+    }
+
+    // scroll top
+    const topBtn = document.getElementById('scrollTop');
+    topBtn.addEventListener('click', ()=> window.scrollTo({top:0,behavior:'smooth'}));
+    window.addEventListener('scroll', ()=> {
+      if(window.scrollY > 400) topBtn.style.display = 'flex'; else topBtn.style.display = 'none';
+    });
+    topBtn.style.display = 'none';
+
+    // TEAM CAROUSEL 
+    (function(){
+      const track = document.querySelector('.team-track');
+      const slides = track ? Array.from(track.children) : [];
+      const dotsWrap = document.querySelector('.team-dots');
+      if(!track || slides.length === 0) return;
+
+      
+      slides.forEach((_,i)=> {
+        const btn = document.createElement('button');
+        btn.setAttribute('aria-label','Go to slide ' + (i+1));
+        btn.addEventListener('click', ()=> go(i));
+        dotsWrap.appendChild(btn);
+      });
+      const dots = Array.from(dotsWrap.children);
+
+      let cur = 0, timer = null;
+      const delay = 3000;
+      const gap = parseFloat(getComputedStyle(track).gap) || 28;
+
+      function slideWidth(){ return slides[0].getBoundingClientRect().width + gap; }
+      function cardsPerView(){
+        const pw = track.parentElement.getBoundingClientRect().width;
+        return Math.max(1, Math.floor(pw / (slides[0].getBoundingClientRect().width + gap)));
+      }
+      function update(){
+        const w = slideWidth();
+        const maxI = Math.max(0, slides.length - cardsPerView());
+        if(cur > maxI) cur = 0;
+        track.style.transform = 'translateX(' + (-cur * w) + 'px)';
+        dots.forEach((d,idx)=> d.classList.toggle('active', idx === cur));
+      }
+      function next(){ const maxI = Math.max(0, slides.length - cardsPerView()); cur = (cur >= maxI ? 0 : cur + 1); update(); }
+      function go(i){ cur = i; update(); reset(); }
+      function start(){ timer = setInterval(next, delay); }
+      function stop(){ clearInterval(timer); timer = null; }
+      function reset(){ stop(); start(); }
+
+      
+      let dragging=false, startX=0;
+      track.addEventListener('pointerdown', e=>{ dragging=true; startX=e.clientX; track.style.transition='none'; stop(); });
+      window.addEventListener('pointerup', e=>{
+        if(!dragging) return; dragging=false; track.style.transition='';
+        const dx = e.clientX - startX;
+        if(dx < -80) cur = Math.min(cur+1, Math.max(0, slides.length - cardsPerView()));
+        if(dx > 80) cur = Math.max(cur-1, 0);
+        update(); reset();
+      });
+
+      
+      track.parentElement.addEventListener('mouseenter', stop);
+      track.parentElement.addEventListener('mouseleave', start);
+
+      
+      setTimeout(()=> { update(); start(); }, 80);
+      window.addEventListener('resize', update);
+    })();
+
+  })();
+  </script>
+
+</body>
+</html>
